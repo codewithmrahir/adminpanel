@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#06060b" />
+  <meta name="description" content="Official APK Download Portal — Direct high-speed Android Smartphone, Android TV & Fire TV Stick universal installer." />
+  <title>MiniTV APK — Official Download Portal</title>
+
+  <link id="faviconLink" rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="config.js"></script>
+  <script src="js/protect.js"></script>
+</head>
+<body>
+  <!-- Ambient Radial Background Layers -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-orb orb-rose"></div>
+    <div class="ambient-orb orb-amber"></div>
+    <div class="ambient-orb orb-blue"></div>
+  </div>
+
+  <!-- Sticky Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Home">
+        <img id="headerLogo" src="assets/logo.svg" alt="App Logo" class="brand-logo" width="42" height="42" />
+        <div class="brand-meta">
+          <span id="brandName" class="brand-title">MiniTV Pro</span>
+          <span id="portalSubtitle" class="brand-subtitle">OFFICIAL PORTAL • VERSION 3</span>
+        </div>
+      </a>
+
+      <nav class="header-actions" aria-label="Primary actions">
+        <span class="live-pill">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="liveStatusBadge">v3.0 Live</span>
+        </span>
+
+        <a id="headerTelegramBtn" href="https://t.me/your_channel_here" target="_blank" rel="noopener noreferrer" class="btn-header-telegram">
+          <span class="tg-circle-sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="13" height="13"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+          </span>
+          <span class="btn-header-label">Join Telegram</span>
+        </a>
+
+        <a id="headerDownloadBtn" href="downloads/MiniTV_Pro_v3.0.apk" class="btn-header-download js-download-trigger">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" width="15" height="15" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <polyline points="7 10 12 15 17 10" />
+            <line x1="12" y1="15" x2="12" y2="3" />
+          </svg>
+          <span>Download <span id="headerVersionShort">v3</span></span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <!-- Left Column -->
+        <div class="hero-content">
+          <div class="eyebrow-pill">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14" class="crown-icon" aria-hidden="true">
+              <path d="M5 16L3 6l5.5 4L12 4l3.5 6L21 6l-2 10H5zm0 2h14v2H5v-2z"/>
+            </svg>
+            <span id="eyebrowBadge">OFFICIAL VERIFIED RELEASE • BUILD 3</span>
+          </div>
+
+          <h1 class="hero-title">
+            <span id="heroTitleWhite">Premium</span>
+            <span id="heroTitleGradient" class="text-gradient">MiniTV APK</span>
+          </h1>
+
+          <div id="versionSubBadge" class="version-sub-pill">
+            OFFICIAL VERSION 3 • v3.0 PRO
+          </div>
+
+          <p id="heroDescription" class="hero-description">
+            Next-generation Live TV experience crafted for <strong>Android Smartphones, Android TV, Google TV &amp; Fire TV Stick</strong>. Instant zero-buffer channel switching, Modern Grid View, TV Remote controls, and 300% Smart Audio Boost.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="hero-cta-row">
+            <a id="heroDownloadBtn" href="downloads/MiniTV_Pro_v3.0.apk" class="cta-card cta-download js-download-trigger">
+              <div class="cta-icon-box" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="22" height="22">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+              </div>
+              <div class="cta-text">
+                <span id="downloadButtonTitle" class="cta-title">Download MiniTV Pro v3</span>
+                <span id="downloadButtonSub" class="cta-sub">Official APK • 15.14 MB • Direct High-Speed</span>
+              </div>
+            </a>
+
+            <a id="heroTelegramBtn" href="https://t.me/your_channel_here" target="_blank" rel="noopener noreferrer" class="cta-card cta-telegram">
+              <div class="cta-icon-circle" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20">
+                  <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+                </svg>
+              </div>
+              <div class="cta-text">
+                <span id="telegramButtonTitle" class="cta-title">Join Telegram</span>
+                <span id="telegramButtonSub" class="cta-sub">Official Updates &amp; Support</span>
+              </div>
+            </a>
+          </div>
+
+          <!-- Compatibility & Utility Pills -->
+          <div class="meta-pills-wrap">
+            <span class="meta-pill meta-pill-green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span id="compatibilityBadge">Works on Android Mobile, Android TV &amp; Firestick</span>
+            </span>
+
+            <span class="meta-pill meta-pill-dark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+              <span id="mirrorBadge">Direct Mirror (.apk)</span>
+            </span>
+          </div>
+
+          <div class="copy-link-row">
+            <button id="copyLinkBtn" type="button" class="btn-copy-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="14" height="14" aria-hidden="true">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+              </svg>
+              <span id="copyLinkLabel">Copy Download Link</span>
+            </button>
+          </div>
+
+          <!-- 4 Stats Row -->
+          <div id="statsGrid" class="stats-grid" aria-label="Package specifications">
+            <!-- Hydrated cleanly by app.js -->
+          </div>
+        </div>
+
+        <!-- Right Column: Showcase & QR Card -->
+        <aside class="hero-showcase" aria-label="Quick mobile QR download">
+          <div class="showcase-card">
+            <div class="showcase-emblem-stage">
+              <div class="emblem-aura" aria-hidden="true"></div>
+              <div class="emblem-ring">
+                <img id="showcaseLogo" src="assets/logo.svg" alt="App Showcase Icon" class="showcase-logo" width="104" height="104" />
+              </div>
+              <span id="showcaseTopBadge" class="floating-badge badge-gold">V3 PRO</span>
+              <span class="floating-badge badge-live">
+                <span class="pulse-dot-sm" aria-hidden="true"></span>
+                <span id="showcaseLiveBadge">UHD LIVE</span>
+              </span>
+            </div>
+
+            <h2 id="showcaseTitle" class="showcase-title">MiniTV Pro</h2>
+            <div id="showcaseEdition" class="showcase-edition-pill">
+              Mobile + Android TV Universal Edition
+            </div>
+
+            <!-- QR Code Container -->
+            <div class="qr-box">
+              <div class="qr-frame" title="Scan to download APK">
+                <div id="qrCodeContainer" class="qr-canvas" role="img" aria-label="QR Code for APK download"></div>
+              </div>
+              <div class="qr-info">
+                <h3 id="qrHeading" class="qr-heading">Scan with Phone Camera</h3>
+                <p id="qrDescription" class="qr-desc">
+                  Scan this QR code from any smartphone to download MiniTV Pro v3 directly in one tap.
+                </p>
+                <div class="qr-release-line">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" width="13" height="13" aria-hidden="true">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                  <span>Latest Release • <span id="qrReleaseDate">08 Dec 2026</span></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Play Protect Bar -->
+            <div class="safety-bar">
+              <div class="safety-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="17" height="17" class="shield-icon" aria-hidden="true">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <polyline points="9 12 11 14 15 10" />
+                </svg>
+                <span id="safetyText">Google Play Protect Verified &amp; Ad-Free</span>
+              </div>
+              <span id="safetyBadge" class="verified-pill">VERIFIED SAFE</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Infinite Scrolling Marquee Ticker -->
+    <div class="marquee-strip" aria-label="App highlights">
+      <div id="marqueeTrack" class="marquee-track">
+        <!-- Populated by app.js for seamless continuous loop -->
+      </div>
+    </div>
+
+    <!-- Why Upgrade Features Section -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header">
+          <span id="featuresEyebrow" class="section-eyebrow">POWER-PACKED UPGRADE</span>
+          <h2 id="featuresTitle" class="section-title">Why Upgrade to Version 3?</h2>
+          <p id="featuresSubtitle" class="section-subtitle">
+            Engineered from the ground up for instant playback, crystal-clear HD/FHD/4K streams, and effortless navigation across mobile and big-screen TVs.
+          </p>
+        </div>
+
+        <div id="featuresGrid" class="features-grid">
+          <!-- Populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Installation Guide Section -->
+    <section class="install-section" id="install-guide">
+      <div class="container">
+        <div class="install-panel">
+          <div class="install-tabs" role="tablist" aria-label="Select device type">
+            <button id="tabMobile" type="button" role="tab" aria-selected="true" aria-controls="stepsGrid" class="install-tab is-active" data-device="mobile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+              <span id="mobileTabLabel">Android Phone / Tablet</span>
+            </button>
+
+            <button id="tabTv" type="button" role="tab" aria-selected="false" aria-controls="stepsGrid" class="install-tab" data-device="tv">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="14" rx="2" ry="2" />
+                <line x1="8" y1="21" x2="16" y2="21" />
+                <line x1="12" y1="18" x2="12" y2="21" />
+              </svg>
+              <span id="tvTabLabel">Android TV / Fire TV Stick</span>
+            </button>
+          </div>
+
+          <div id="stepsGrid" class="steps-grid" role="tabpanel" aria-labelledby="tabMobile">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Telegram Community Banner -->
+    <section class="telegram-section">
+      <div class="container">
+        <div class="telegram-banner">
+          <div class="telegram-banner-left">
+            <div class="telegram-orb-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="32" height="32">
+                <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+              </svg>
+            </div>
+            <div class="telegram-banner-copy">
+              <h2 id="telegramBannerTitle" class="telegram-banner-title">Join Our Official MiniTV Telegram Channel</h2>
+              <p id="telegramBannerText" class="telegram-banner-text">
+                Get instant announcements, new APK updates, live event schedules, subscription access, and direct 24/7 support on Telegram.
+              </p>
+            </div>
+          </div>
+
+          <a id="telegramBannerBtn" href="https://t.me/your_channel_here" target="_blank" rel="noopener noreferrer" class="btn-telegram-banner">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18" aria-hidden="true">
+              <path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/>
+            </svg>
+            <span id="telegramBannerButtonText">Join Telegram Channel</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Dark Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span id="footerDisclaimer" class="footer-note">Official Distribution Portal • Universal ARM64 / ARMv7a Android APK</span>
+        <span id="packageInfo" class="footer-pkg">Package: com.minitv.pro • Android 6.0+</span>
+      </div>
+      <div class="footer-right">
+        <a href="#features" class="footer-link">Features</a>
+        <a href="#install-guide" class="footer-link">Install Guide</a>
+        <button type="button" id="footerCopyBtn" class="footer-link footer-link-btn">Copy APK Link</button>
+        <span id="copyrightText" class="footer-copy">© 2026 MiniTV Pro. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Feedback -->
+  <div id="toastNotification" class="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-icon" aria-hidden="true">✓</span>
+    <span id="toastMessage">Link copied to clipboard!</span>
+  </div>
+
+  <script src="js/qrcode.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
